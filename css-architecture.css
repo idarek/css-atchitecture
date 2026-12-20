@@ -90,8 +90,9 @@
 html {
   font-family: var(--font-main);
 
-  /* A11y: 100% = the user's own browser font-size setting (16px by default).
-     A fixed px value overrides low-vision users' preferences. */
+  /* A11y: 100% keeps the user's browser font-size setting (16px by default).
+     To also respect OS-level text scaling on mobile, add
+     <meta name="text-scale" content="scale"> to <head>. */
   font-size: 100%;
 
   /* Reserves scrollbar space so the layout never shifts.
